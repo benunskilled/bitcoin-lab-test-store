@@ -4,7 +4,7 @@ services:
       APP_HOST: bltest-peerlab_dashboard_1
       APP_PORT: 8788
   dashboard:
-    image: ghcr.io/benunskilled/peer-lab:0.1.0-test.93.1@sha256:8ac06cfa91c698a093f8014b0b40426f3fe17bdd4c1e3ad76f21b12335b76484
+    image: ghcr.io/benunskilled/peer-lab:0.1.0-test.94.1@sha256:7f33969a65b33359fcd15232287216324a83be47cbbe81aea5218c11190655e6
     user: 1000:1000
     init: true
     restart: on-failure
@@ -27,6 +27,7 @@ services:
       APP_BITCOIN_RPC_PASS: $APP_BITCOIN_RPC_PASS
       APP_BITCOIN_ZMQ_HASHBLOCK_PORT: $APP_BITCOIN_ZMQ_HASHBLOCK_PORT
       APP_BITCOIN_NETWORK: $APP_BITCOIN_NETWORK
+      APP_BITCOIN_IPC_ENABLED: ${APP_BITCOIN_IPC_ENABLED:-false}
       DATA_DIR: /data
       DASHBOARD_PORT: '8788'
       TRUSTED_PROXY_HOST: bltest-peerlab_app_proxy_1
@@ -44,7 +45,7 @@ services:
       retries: 3
       start_period: 30s
   peer-profiler:
-    image: ghcr.io/benunskilled/peer-lab:0.1.0-test.93.1@sha256:8ac06cfa91c698a093f8014b0b40426f3fe17bdd4c1e3ad76f21b12335b76484
+    image: ghcr.io/benunskilled/peer-lab:0.1.0-test.94.1@sha256:7f33969a65b33359fcd15232287216324a83be47cbbe81aea5218c11190655e6
     user: 1000:1000
     init: true
     restart: on-failure
@@ -80,7 +81,7 @@ services:
       retries: 2
       start_period: 60s
   relay-profiler:
-    image: ghcr.io/benunskilled/peer-lab:0.1.0-test.93.1@sha256:8ac06cfa91c698a093f8014b0b40426f3fe17bdd4c1e3ad76f21b12335b76484
+    image: ghcr.io/benunskilled/peer-lab:0.1.0-test.94.1@sha256:7f33969a65b33359fcd15232287216324a83be47cbbe81aea5218c11190655e6
     user: 1000:1000
     init: true
     restart: on-failure
@@ -115,7 +116,7 @@ services:
       retries: 2
       start_period: 60s
   stratum-race:
-    image: ghcr.io/benunskilled/peer-lab:0.1.0-test.93.1@sha256:8ac06cfa91c698a093f8014b0b40426f3fe17bdd4c1e3ad76f21b12335b76484
+    image: ghcr.io/benunskilled/peer-lab:0.1.0-test.94.1@sha256:7f33969a65b33359fcd15232287216324a83be47cbbe81aea5218c11190655e6
     user: 1000:1000
     init: true
     restart: on-failure
@@ -150,7 +151,7 @@ services:
       retries: 2
       start_period: 60s
   peers:
-    image: ghcr.io/benunskilled/peer-lab:0.1.0-test.93.1@sha256:8ac06cfa91c698a093f8014b0b40426f3fe17bdd4c1e3ad76f21b12335b76484
+    image: ghcr.io/benunskilled/peer-lab:0.1.0-test.94.1@sha256:7f33969a65b33359fcd15232287216324a83be47cbbe81aea5218c11190655e6
     user: 1000:1000
     restart: on-failure
     read_only: true
