@@ -4,7 +4,7 @@ services:
       APP_HOST: bltest-peerlab_dashboard_1
       APP_PORT: 8788
   dashboard:
-    image: ghcr.io/benunskilled/peer-lab:0.1.0-test.89.1@sha256:419c83c1b1d92fa3fa12830b9161c087a203e48a35e750deaeb504528535e832
+    image: ghcr.io/benunskilled/peer-lab:0.1.0-test.90.1@sha256:eafca29f8a47934c1bcca2de258766de5eb7cb481f907ca10e0c97f0152102f6
     user: 1000:1000
     init: true
     restart: on-failure
@@ -44,7 +44,7 @@ services:
       retries: 3
       start_period: 30s
   peer-profiler:
-    image: ghcr.io/benunskilled/peer-lab:0.1.0-test.89.1@sha256:419c83c1b1d92fa3fa12830b9161c087a203e48a35e750deaeb504528535e832
+    image: ghcr.io/benunskilled/peer-lab:0.1.0-test.90.1@sha256:eafca29f8a47934c1bcca2de258766de5eb7cb481f907ca10e0c97f0152102f6
     user: 1000:1000
     init: true
     restart: on-failure
@@ -80,7 +80,7 @@ services:
       retries: 2
       start_period: 60s
   relay-profiler:
-    image: ghcr.io/benunskilled/peer-lab:0.1.0-test.89.1@sha256:419c83c1b1d92fa3fa12830b9161c087a203e48a35e750deaeb504528535e832
+    image: ghcr.io/benunskilled/peer-lab:0.1.0-test.90.1@sha256:eafca29f8a47934c1bcca2de258766de5eb7cb481f907ca10e0c97f0152102f6
     user: 1000:1000
     init: true
     restart: on-failure
@@ -115,7 +115,7 @@ services:
       retries: 2
       start_period: 60s
   stratum-race:
-    image: ghcr.io/benunskilled/peer-lab:0.1.0-test.89.1@sha256:419c83c1b1d92fa3fa12830b9161c087a203e48a35e750deaeb504528535e832
+    image: ghcr.io/benunskilled/peer-lab:0.1.0-test.90.1@sha256:eafca29f8a47934c1bcca2de258766de5eb7cb481f907ca10e0c97f0152102f6
     user: 1000:1000
     init: true
     restart: on-failure
@@ -150,7 +150,7 @@ services:
       retries: 2
       start_period: 60s
   peers:
-    image: ghcr.io/benunskilled/peer-lab:0.1.0-test.89.1@sha256:419c83c1b1d92fa3fa12830b9161c087a203e48a35e750deaeb504528535e832
+    image: ghcr.io/benunskilled/peer-lab:0.1.0-test.90.1@sha256:eafca29f8a47934c1bcca2de258766de5eb7cb481f907ca10e0c97f0152102f6
     user: 1000:1000
     restart: on-failure
     read_only: true
