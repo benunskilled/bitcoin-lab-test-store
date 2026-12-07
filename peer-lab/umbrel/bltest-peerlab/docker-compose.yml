@@ -32,6 +32,7 @@ services:
       TRUSTED_PROXY_HOST: bltest-peerlab_app_proxy_1
       PEERS_HEALTH_URL: http://bltest-peerlab_peers_1:8789/api/health
       PEERS_URL: http://bltest-peerlab_peers_1:8789
+      PEERS_TOKEN: $APP_SEED
     healthcheck:
       test:
       - CMD
@@ -69,6 +70,7 @@ services:
       APP_BITCOIN_NETWORK: $APP_BITCOIN_NETWORK
       DATA_DIR: /data
       PEERS_URL: http://bltest-peerlab_peers_1:8789
+      PEERS_TOKEN: $APP_SEED
     healthcheck:
       test:
       - CMD
@@ -167,6 +169,7 @@ services:
       APP_BITCOIN_TOR_PROXY_IP: $APP_BITCOIN_TOR_PROXY_IP
       APP_BITCOIN_I2P_DAEMON_IP: $APP_BITCOIN_I2P_DAEMON_IP
       PEERS_PORT: '8789'
+      PEERS_TOKEN: $APP_SEED
       DASHBOARD_HEALTH_URL: http://bltest-peerlab_dashboard_1:8788/api/health
     healthcheck:
       test:
