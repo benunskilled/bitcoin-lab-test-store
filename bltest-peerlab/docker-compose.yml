@@ -4,7 +4,7 @@ services:
       APP_HOST: bltest-peerlab_dashboard_1
       APP_PORT: 8788
   dashboard:
-    image: ghcr.io/benunskilled/peer-lab:0.1.0-test.99.1@sha256:933939c42d14e44173adaa37798e007ffe4ddf726755680895e070a615afaf6e
+    image: ghcr.io/benunskilled/peer-lab:0.1.0-test.100.1@sha256:a4480531250d06a6579289356ee61c0c14f92f281814415092c57dbebeb5b5d5
     user: 1000:1000
     init: true
     restart: on-failure
@@ -32,6 +32,7 @@ services:
       TRUSTED_PROXY_HOST: bltest-peerlab_app_proxy_1
       PEERS_HEALTH_URL: http://bltest-peerlab_peers_1:8789/api/health
       PEERS_URL: http://bltest-peerlab_peers_1:8789
+      PEERS_TOKEN: $APP_SEED
     healthcheck:
       test:
       - CMD
@@ -44,7 +45,7 @@ services:
       retries: 3
       start_period: 30s
   peer-profiler:
-    image: ghcr.io/benunskilled/peer-lab:0.1.0-test.99.1@sha256:933939c42d14e44173adaa37798e007ffe4ddf726755680895e070a615afaf6e
+    image: ghcr.io/benunskilled/peer-lab:0.1.0-test.100.1@sha256:a4480531250d06a6579289356ee61c0c14f92f281814415092c57dbebeb5b5d5
     user: 1000:1000
     init: true
     restart: on-failure
@@ -69,6 +70,7 @@ services:
       APP_BITCOIN_NETWORK: $APP_BITCOIN_NETWORK
       DATA_DIR: /data
       PEERS_URL: http://bltest-peerlab_peers_1:8789
+      PEERS_TOKEN: $APP_SEED
     healthcheck:
       test:
       - CMD
@@ -80,7 +82,7 @@ services:
       retries: 2
       start_period: 60s
   relay-profiler:
-    image: ghcr.io/benunskilled/peer-lab:0.1.0-test.99.1@sha256:933939c42d14e44173adaa37798e007ffe4ddf726755680895e070a615afaf6e
+    image: ghcr.io/benunskilled/peer-lab:0.1.0-test.100.1@sha256:a4480531250d06a6579289356ee61c0c14f92f281814415092c57dbebeb5b5d5
     user: 1000:1000
     init: true
     restart: on-failure
@@ -116,7 +118,7 @@ services:
       retries: 2
       start_period: 60s
   stratum-race:
-    image: ghcr.io/benunskilled/peer-lab:0.1.0-test.99.1@sha256:933939c42d14e44173adaa37798e007ffe4ddf726755680895e070a615afaf6e
+    image: ghcr.io/benunskilled/peer-lab:0.1.0-test.100.1@sha256:a4480531250d06a6579289356ee61c0c14f92f281814415092c57dbebeb5b5d5
     user: 1000:1000
     init: true
     restart: on-failure
@@ -151,7 +153,7 @@ services:
       retries: 2
       start_period: 60s
   peers:
-    image: ghcr.io/benunskilled/peer-lab:0.1.0-test.99.1@sha256:933939c42d14e44173adaa37798e007ffe4ddf726755680895e070a615afaf6e
+    image: ghcr.io/benunskilled/peer-lab:0.1.0-test.100.1@sha256:a4480531250d06a6579289356ee61c0c14f92f281814415092c57dbebeb5b5d5
     user: 1000:1000
     restart: on-failure
     read_only: true
@@ -167,6 +169,7 @@ services:
       APP_BITCOIN_TOR_PROXY_IP: $APP_BITCOIN_TOR_PROXY_IP
       APP_BITCOIN_I2P_DAEMON_IP: $APP_BITCOIN_I2P_DAEMON_IP
       PEERS_PORT: '8789'
+      PEERS_TOKEN: $APP_SEED
       DASHBOARD_HEALTH_URL: http://bltest-peerlab_dashboard_1:8788/api/health
     healthcheck:
       test:
