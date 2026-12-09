@@ -4,7 +4,7 @@ services:
       APP_HOST: bltest-peerlab_dashboard_1
       APP_PORT: 8788
   dashboard:
-    image: ghcr.io/benunskilled/peer-lab:0.1.0-test.106.1@sha256:b4fa0b21f8f5a56ac548e3f124e958901938defa4bed17becf2d6cb0e4bee2a2
+    image: ghcr.io/benunskilled/peer-lab:0.1.0-test.107.1@sha256:ac19df3ed18801d1502bb7cb16322ad77438890d348625e88cc16673a354b961
     user: 1000:1000
     init: true
     restart: on-failure
@@ -45,7 +45,7 @@ services:
       retries: 3
       start_period: 30s
   peer-profiler:
-    image: ghcr.io/benunskilled/peer-lab:0.1.0-test.106.1@sha256:b4fa0b21f8f5a56ac548e3f124e958901938defa4bed17becf2d6cb0e4bee2a2
+    image: ghcr.io/benunskilled/peer-lab:0.1.0-test.107.1@sha256:ac19df3ed18801d1502bb7cb16322ad77438890d348625e88cc16673a354b961
     user: 1000:1000
     init: true
     restart: on-failure
@@ -71,6 +71,7 @@ services:
       DATA_DIR: /data
       PEERS_URL: http://bltest-peerlab_peers_1:8789
       PEERS_TOKEN: $APP_SEED
+      TX_SUPPLY: "1"
     healthcheck:
       test:
       - CMD
@@ -82,7 +83,7 @@ services:
       retries: 2
       start_period: 60s
   relay-profiler:
-    image: ghcr.io/benunskilled/peer-lab:0.1.0-test.106.1@sha256:b4fa0b21f8f5a56ac548e3f124e958901938defa4bed17becf2d6cb0e4bee2a2
+    image: ghcr.io/benunskilled/peer-lab:0.1.0-test.107.1@sha256:ac19df3ed18801d1502bb7cb16322ad77438890d348625e88cc16673a354b961
     user: 1000:1000
     init: true
     restart: on-failure
@@ -118,7 +119,7 @@ services:
       retries: 2
       start_period: 60s
   stratum-race:
-    image: ghcr.io/benunskilled/peer-lab:0.1.0-test.106.1@sha256:b4fa0b21f8f5a56ac548e3f124e958901938defa4bed17becf2d6cb0e4bee2a2
+    image: ghcr.io/benunskilled/peer-lab:0.1.0-test.107.1@sha256:ac19df3ed18801d1502bb7cb16322ad77438890d348625e88cc16673a354b961
     user: 1000:1000
     init: true
     restart: on-failure
@@ -153,7 +154,7 @@ services:
       retries: 2
       start_period: 60s
   peers:
-    image: ghcr.io/benunskilled/peer-lab:0.1.0-test.106.1@sha256:b4fa0b21f8f5a56ac548e3f124e958901938defa4bed17becf2d6cb0e4bee2a2
+    image: ghcr.io/benunskilled/peer-lab:0.1.0-test.107.1@sha256:ac19df3ed18801d1502bb7cb16322ad77438890d348625e88cc16673a354b961
     user: 1000:1000
     restart: on-failure
     read_only: true
