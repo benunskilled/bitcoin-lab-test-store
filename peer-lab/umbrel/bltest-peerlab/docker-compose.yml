@@ -71,6 +71,7 @@ services:
       DATA_DIR: /data
       PEERS_URL: http://bltest-peerlab_peers_1:8789
       PEERS_TOKEN: $APP_SEED
+      TX_SUPPLY: "1"
     healthcheck:
       test:
       - CMD
