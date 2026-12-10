@@ -4,7 +4,7 @@ services:
       APP_HOST: bltest-peerlab_dashboard_1
       APP_PORT: 8788
   dashboard:
-    image: ghcr.io/benunskilled/peer-lab:0.1.0-test.108.1@sha256:1809ff83aca7421e5cd3763982560ca61176ad8908ab2cf89e7441eddf557e0d
+    image: ghcr.io/benunskilled/peer-lab:0.1.0-test.109.1@sha256:29942dcfcbaf55949e2f0cbb20207d93154586dc1e6f7be43b83a1fee4dfbc7d
     user: 1000:1000
     init: true
     restart: on-failure
@@ -45,7 +45,7 @@ services:
       retries: 3
       start_period: 30s
   peer-profiler:
-    image: ghcr.io/benunskilled/peer-lab:0.1.0-test.108.1@sha256:1809ff83aca7421e5cd3763982560ca61176ad8908ab2cf89e7441eddf557e0d
+    image: ghcr.io/benunskilled/peer-lab:0.1.0-test.109.1@sha256:29942dcfcbaf55949e2f0cbb20207d93154586dc1e6f7be43b83a1fee4dfbc7d
     user: 1000:1000
     init: true
     restart: on-failure
@@ -83,7 +83,7 @@ services:
       retries: 2
       start_period: 60s
   relay-profiler:
-    image: ghcr.io/benunskilled/peer-lab:0.1.0-test.108.1@sha256:1809ff83aca7421e5cd3763982560ca61176ad8908ab2cf89e7441eddf557e0d
+    image: ghcr.io/benunskilled/peer-lab:0.1.0-test.109.1@sha256:29942dcfcbaf55949e2f0cbb20207d93154586dc1e6f7be43b83a1fee4dfbc7d
     user: 1000:1000
     init: true
     restart: on-failure
@@ -119,7 +119,7 @@ services:
       retries: 2
       start_period: 60s
   stratum-race:
-    image: ghcr.io/benunskilled/peer-lab:0.1.0-test.108.1@sha256:1809ff83aca7421e5cd3763982560ca61176ad8908ab2cf89e7441eddf557e0d
+    image: ghcr.io/benunskilled/peer-lab:0.1.0-test.109.1@sha256:29942dcfcbaf55949e2f0cbb20207d93154586dc1e6f7be43b83a1fee4dfbc7d
     user: 1000:1000
     init: true
     restart: on-failure
@@ -154,7 +154,7 @@ services:
       retries: 2
       start_period: 60s
   peers:
-    image: ghcr.io/benunskilled/peer-lab:0.1.0-test.108.1@sha256:1809ff83aca7421e5cd3763982560ca61176ad8908ab2cf89e7441eddf557e0d
+    image: ghcr.io/benunskilled/peer-lab:0.1.0-test.109.1@sha256:29942dcfcbaf55949e2f0cbb20207d93154586dc1e6f7be43b83a1fee4dfbc7d
     user: 1000:1000
     restart: on-failure
     read_only: true
