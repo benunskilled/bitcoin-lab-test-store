@@ -10,7 +10,7 @@ services:
     restart: on-failure
     read_only: true
     tmpfs:
-    - /tmp
+    - /tmp:rw,noexec,nosuid,nodev
     security_opt:
     - no-new-privileges:true
     cap_drop:
@@ -32,7 +32,7 @@ services:
       TRUSTED_PROXY_HOST: bltest-peerlab_app_proxy_1
       PEERS_HEALTH_URL: http://bltest-peerlab_peers_1:8789/api/health
       PEERS_URL: http://bltest-peerlab_peers_1:8789
-      PEERS_TOKEN: $APP_SEED
+      PEERS_TOKEN: "${APP_PEER_LAB_TEST_TOKEN:?Missing Peer Lab token}"
     healthcheck:
       test:
       - CMD
@@ -51,7 +51,7 @@ services:
     restart: on-failure
     read_only: true
     tmpfs:
-    - /tmp
+    - /tmp:rw,noexec,nosuid,nodev
     security_opt:
     - no-new-privileges:true
     cap_drop:
@@ -70,7 +70,7 @@ services:
       APP_BITCOIN_NETWORK: $APP_BITCOIN_NETWORK
       DATA_DIR: /data
       PEERS_URL: http://bltest-peerlab_peers_1:8789
-      PEERS_TOKEN: $APP_SEED
+      PEERS_TOKEN: "${APP_PEER_LAB_TEST_TOKEN:?Missing Peer Lab token}"
       TX_SUPPLY: "1"
     healthcheck:
       test:
@@ -89,7 +89,7 @@ services:
     restart: on-failure
     read_only: true
     tmpfs:
-    - /tmp
+    - /tmp:rw,noexec,nosuid,nodev
     security_opt:
     - no-new-privileges:true
     cap_drop:
@@ -125,7 +125,7 @@ services:
     restart: on-failure
     read_only: true
     tmpfs:
-    - /tmp
+    - /tmp:rw,noexec,nosuid,nodev
     security_opt:
     - no-new-privileges:true
     cap_drop:
@@ -167,10 +167,10 @@ services:
       APP_BITCOIN_RPC_PORT: $APP_BITCOIN_RPC_PORT
       APP_BITCOIN_RPC_USER: $APP_BITCOIN_RPC_USER
       APP_BITCOIN_RPC_PASS: $APP_BITCOIN_RPC_PASS
-      APP_BITCOIN_TOR_PROXY_IP: $APP_BITCOIN_TOR_PROXY_IP
-      APP_BITCOIN_I2P_DAEMON_IP: $APP_BITCOIN_I2P_DAEMON_IP
+      APP_BITCOIN_TOR_PROXY_IP: ${APP_BITCOIN_TOR_PROXY_IP:-}
+      APP_BITCOIN_I2P_DAEMON_IP: ${APP_BITCOIN_I2P_DAEMON_IP:-}
       PEERS_PORT: '8789'
-      PEERS_TOKEN: $APP_SEED
+      PEERS_TOKEN: "${APP_PEER_LAB_TEST_TOKEN:?Missing Peer Lab token}"
       DASHBOARD_HEALTH_URL: http://bltest-peerlab_dashboard_1:8788/api/health
     healthcheck:
       test:
